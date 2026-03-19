@@ -5,7 +5,6 @@ project:
 website:
   title: "PMK_Website"
   navbar:
-    logo:
     left:
       - text: "Home"
         href: about.qmd
@@ -17,13 +16,6 @@ website:
         href: https://github.com/pmkleindl
     toggle-position: left
     tools-collapse: true
-    
-  
-  page-footer:
-    left: @ Paige M. Kleindl 2026
-    right:
-      - icon: github
-        href: https://github.com/pmkleindl
         
         
 format:
