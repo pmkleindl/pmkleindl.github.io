@@ -11,10 +11,7 @@ website:
         href: about.qmd
       - text: "Research"
         href: index.qmd
-      - text: "CV"
-        href: cv.qmd
-      - text: "Art"
-        href: art.qmd
+
     tools: 
       - icon: github
         href: https://github.com/pmkleindl
