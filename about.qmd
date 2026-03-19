@@ -1,8 +1,8 @@
 ---
-title: "About"
+title: "Research"
 ---
 
-About this site
+Paige M. Kleindl has humble beginnings on a small man-made lake located in southeastern Michigan, USA. 
 
 ```{r}
 1 + 1

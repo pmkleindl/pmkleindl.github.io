@@ -5,11 +5,30 @@ project:
 website:
   title: "PMK_Website"
   navbar:
+    logo:
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
-
+      - text: "Home"
+        href: about.qmd
+      - text: "Research"
+        href: index.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Art"
+        href: art.qmd
+    tools: 
+      - icon: github
+        href: https://github.com/pmkleindl
+    toggle-position: left
+    tools-collapse: true
+    
+  
+  page-footer:
+    left: @ Paige M. Kleindl 2026
+    right:
+      - icon: github
+        href: https://github.com/pmkleindl
+        
+        
 format:
   html:
     theme:

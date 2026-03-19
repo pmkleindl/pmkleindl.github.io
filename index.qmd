@@ -1,8 +1,18 @@
 ---
-title: "PMK_Website"
+title: "Home"
+about:
+  template: jolla
+  image: Paige Kleindl August August 2024 -01362.jpg
+  links:
+    - icon: twitter
+      text: twitter
+      href: https://twitter.com
+    - icon: github
+      text: Github
+      href: https://github.com/pmkleindl
 ---
 
-This is a Quarto website.
+Hi it is me, Paige the ecosystem ecologist!
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
