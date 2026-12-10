@@ -1,5 +1,9 @@
 ---
 title: "About Me"
+format:
+  html:
+    page-layout: full
+editor: visual
 ---
 ::: {.content-block}
 ::: {.feature}
