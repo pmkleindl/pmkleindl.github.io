@@ -1,0 +1,87 @@
+---
+title: "Research"
+---
+::: {.content-block}
+::: {.feature}
+### Environmental context shapes the biotic interactions between communities
+
+<img src="images/drymat.jpg" width="300" height="300" shape="round" style="float:right; margin-left: 20px;"/> Using two observational surveys and an experiment in the most hydrologically stressed regions of the Everglades, I examined macrophyte and microbial mat biomass associations along the hydroperiod gradient (i.e., inundation length) and responses to removal of the mat and macrophyte community, respectively. Greater hydrologic stress in shorter hydroperiod conditions not only increased the the frequency of significant macrophyte-microbial mat interactions, but also initiated the shift from competitive to facilitative interactions, with microbial mat moisture-retentive adaptations mediating macrophyte biomass where desiccation was prolonged.
+
+::: {.learn-more}
+[Kleindl et al. 2025, Ecosphere >>](https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1002/ecs2.70384)
+:::
+
+<br>
+<br>
+<br>
+<br>
+
+::: {.content-block}
+::: {.feature}
+
+
+::: {.feature}
+### Restoration and hydrologic variability jointly impact community structure
+
+<img src="images/lilypads.jpg" width="300" height="300" shape="round" style="float:right; margin-left: 20px;"/>Macrophyte surveys from pre- and post-restoration of an industrialized lake shoreline revealed minimal increases in species density and richness, with differences between restored habitat responses due to variation in location slope and wave exposure. Reference littoral areas still had higher habitat quality compared to restored sites, and the conservative improvement of restored communities was partially attributed to increased water levels.
+
+::: {.learn-more}
+[Kleindl and Steinman 2021, Aquatic Botany >>](https://www.sciencedirect.com/science/article/pii/S0304377020301376)
+:::
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+::: {.content-block}
+::: {.feature}
+
+
+::: {.feature}
+### Riparian overstory can influence in-stream benthic communities
+
+<img src="images/stream.jpg" width="300" height="300" shape="round" style="float:right; margin-left: 20px;"/> Algal and macroinvertebrate communities from a stream traversing through a maple upland forest, hemlock ravine, and lowland forest dominated by silver maple, box elder, and american sycamore were compared during spring and summer sampling. Seasonality more strongly influenced community composition that sampling location; algal communities were not influenced by riparian tree composition, but macroinvertebrate richness and density were lower in the ravine compared to the lowland.
+
+::: {.learn-more}
+[Kleindl et al. 2016, Northeastern Naturalist >>](https://bioone.org/journals/northeastern-naturalist/volume-23/issue-4/045.023.0408/Influences-of-a-Tsuga-canadensis-L-Carriere-Eastern-Hemlock-Riparian/10.1656/045.023.0408.short)
+:::
+
+<br>
+<br>
+<br>
+<br>
+
+::: {.feature}
+### Projects In Progress
+
+- Shallow freshwater ecosystem trophic status assessment: reevaluating relationships between producer biomass and phosphorus to more accurately reflect enrichment of benthic habitats.
+
+- Metacommunity distribution across heterogeneous landscapes: the role of biotic associations between co-occuring communities in shaping biodiversity.
+
+- Microbial mat ultrastructure responses to phosphorus: the spatial breakdown of epiphytic and benthic communities undergoing enrichment.
+
+:::
+
+<br>
+<br>
+<br>
+
+::: {.feature}
+### Open Data and Code
+Datasets I have published and made publicly available through the Environmental Data Initiative (EDI) Data Portal:
+
+- Primary producer biomass and nutrient stocks in phosphorus-limited shallow freshwater ecosystems: literature review data from 1921 - 2024. (2026) [Dataset >>](https://doi.org/10.6073/pasta/869c1dab45acb9393815d7d0a58df708)
+
+- Macrophyte and microbial mat biomass co-variation along a hydrologic gradient and response to a removal experiment in temporary wetlands Everglades, FL, USA. (2024) [Dataset >>](https://doi.org/10.6073/pasta/01ef607bc7090c3488e5bcb7475847e9)
+
+[Code on Github >>](https://github.com/pmkleindl/)
+
+
+:::
+
+:::
+
+
+

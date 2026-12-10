@@ -1,0 +1,15 @@
+---
+title: caverns
+author: Paige M Kleindl
+image: ../images/caverns.jpg
+description: Acrylic on canvas
+categories: individual
+date: 2023-12-01 08:10:41
+format:
+  html:
+    page-layout: full
+---
+
+![](../images/caverns.jpg)
+
+Some diatoms consist of symmetrical and tightly pack arrangements of shapes that combine to form flawless and mesmerizing patterns. Others, like the Surriella, are more organic in form with simple inner landscapes that do not demand order. The few dimples (areolae) and wide connecting undulations make Surirelloid diatoms unique from all others. Colors combine with overlapping curves and circles to explore what it means to be a diatom with a 'go with the flow' attitude. Instead of adhering to the inner cell space, I explored a more abstract interpretation on this diatom group.

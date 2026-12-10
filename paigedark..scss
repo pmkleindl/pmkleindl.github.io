@@ -1,0 +1,72 @@
+</>SCSS
+
+/* =========================
+   PAIGE DARK MODE (TRESTLES SAFE)
+   ========================= */
+
+/* Core palette */
+:root {
+  --cream: #FDFBF7;
+  --dark: #363535;
+  --accent: #E67755;
+}
+
+/* =========================
+   GLOBAL DARK MODE OVERRIDE
+   ========================= */
+
+.quarto-dark body {
+  background-color: var(--dark) !important;
+  color: var(--cream) !important;
+}
+
+/* links */
+.quarto-dark a {
+  color: var(--accent) !important;
+}
+
+/* =========================
+   NAVBAR (Trestles override-safe)
+   ========================= */
+
+.quarto-dark .navbar {
+  background-color: var(--cream) !important;
+}
+
+.quarto-dark .navbar a {
+  color: var(--dark) !important;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.quarto-dark footer,
+.quarto-dark .footer {
+  background-color: var(--accent) !important;
+  color: var(--cream) !important;
+}
+
+/* =========================
+   CONTENT AREAS (Trestles fix)
+   ========================= */
+
+.quarto-dark .content,
+.quarto-dark .quarto-container,
+.quarto-dark main {
+  background-color: var(--dark) !important;
+  color: var(--cream) !important;
+}
+
+/* =========================
+   REMOVE unwanted light backgrounds
+   ========================= */
+
+.quarto-dark .sidebar,
+.quarto-dark .quarto-sidebar {
+  background-color: var(--dark) !important;
+}
+
+body {
+  outline: 10px solid red !important;
+}

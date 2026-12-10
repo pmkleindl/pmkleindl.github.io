@@ -1,0 +1,17 @@
+---
+title: phase
+author: Paige M Kleindl
+image: ../images/connection.jpg
+description: Acrylic on canvas
+categories: interaction
+date: 2025-11-01 08:10:41
+format:
+  html:
+    page-layout: full
+---
+
+![](../images/connection.jpg)
+
+When looking across the vast Everglades, you can get lost in the monotony of sawgrass (Cladium jamaicense) and spikerush (Eleocharis cellulosa) aquatic plants scattered on drier land or pools of water, respectively. But under the water’s surface is a whole community of algae called microbial mats that drape over any surface it can find. We call the epiphytic microbial mats attached to these plants “sweaters” since they are thick, and fluffy, and puff out from the plant. The interactions between the microbial mat and macrophytes (aquatic plants) is a mystery that I am unraveling through my dissertation research. The different types of sweaters growing on the spikerush stems represent different algal components of the microbial mat, connecting with each other and the macrophyte they are attached to.
+
+

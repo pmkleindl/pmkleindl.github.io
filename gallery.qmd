@@ -1,0 +1,21 @@
+---
+title: "Gallery"
+subtitle: "Intrigue for my favorite bioindicators evolved from a personal obsession into the defining characteristics of my paintings where morphological complexity and color combine to depict diatoms as they do and do not appear under the microscope."
+listing:
+  contents: gallery/*.qmd
+  type: grid
+  image-height: "100%"
+  sort-ui: [date,categories]
+  sort: "date desc"
+  grid-columns: 2
+  page-size: 40
+  grid-item-border: false
+  fields: [image]
+  categories: true
+  
+format:
+  html:
+    page-layout: full
+---
+
+Copyright 2023-2026 Paige M Kleindl. All Rights Reserved.

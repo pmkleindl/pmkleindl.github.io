@@ -1,0 +1,16 @@
+---
+title: phase
+author: Paige M Kleindl
+image: ../images/phase.jpg
+description: Acrylic on canvas
+categories: individual
+date: 2023-11-01 08:10:41
+format:
+  html:
+    page-layout: full
+---
+
+![](../images/phase.jpg)
+
+Taking the micro- to macro-scale, this acrylic on canvas highlights the morphological structures of a group of algae called diatoms. Diatoms form glass (silica) cell walls that contain rows (striae) of tiny holes (areolae), which create intricate and ornate designs. In the middle of some diatom species, there are elongated caverns called raphes, where mucilage is released to aid in cell movement, much like snails. When looking under the microscope, cell ornamentation is distinguishable by adjusting the amount and angles of light, which inspired the contrasting hues of blue and yellow. This piece was the first diatom painting I created, and I used morphological features from the diatom genus Encyonema as inspiration.
+

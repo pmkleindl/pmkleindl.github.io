@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+
+//Fonts
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap');
+
+// Colors
+$cream: #FDFBF7;
+$dark-gray: #363535;
+$field-shirt: #E67755;
+
+// Base document colors
+$navbar-bg: $cream; // navbar
+$navbar-fg: $dark-gray; // navbar foreground elements
+$navbar-hl: $field-shirt; // highlight color when hovering over navbar links
+$body-bg: $cream; // page background 
+$body-color: $dark-gray; // page text 
+$footer-bg: $field-shirt; // footer 
+$footer-fg: $cream; // footer foreground elements
+$link-color: $field-shirt; // hyperlinks 
+
+.columns {
+  display: flex !important;
+  gap: 20px;
+}
+
+.column {
+  flex: 1;
+}

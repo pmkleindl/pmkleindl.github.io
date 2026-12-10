@@ -1,0 +1,22 @@
+---
+title: "Art and Science Integration"
+---
+
+Together, science and art help us explain what is felt, seen, and learned when we encounter the outdoors. Our experiences in nature and our relationship with it molds our identity as humans as well as our understanding of its function and components. We can use multiple modes of media to illustrate the environment's ecological processes, external pressures and their consequences, resilience or fragility, and necessity for continued existence.
+
+I like to position myself at the periphery of both disciplines, among artistic scientists and nature-inspired artists, as a participator and as a  curator of  spaces for the creation and public display of works.
+
+::: {.content-block}
+::: {.feature}
+### More Than A Scientist Exibition
+
+<img src="images/stem.jpg" width="300" height="300" shape="round" style="float:right; margin-left: 20px;"/> In 2024, I organized and designed an ever-evolving exhibit of art created by students, staff, and faculty associated with the Florida Coastal Everglades Long-Term Ecological Research Network [(FCE LTER)](https://fcelter.fiu.edu/) Program based at Florida International University. Over 60 different photographs, watercolors, block prints, embroidery, and paintings have cycled through this installation, which has been on display seven times at both scientific conferences and in formal gallery spaces. Each piece captures an person's experiences with and perspectives of the Greater Everglades ecosystem, with the goal of highlighting the multifaceted nature of scientists whose passions for the River of Grass is expressed through presentations, peer-reviewed journal articles, and works of art.
+
+
+::: {.learn-more}
+[LTER Short Story >>](https://lternet.edu/stories/more-than-a-scientist-the-seeds-and-fruits-of-artistic-expression-in-the-fce-lter/)
+:::
+
+::: {.learn-more}
+[FIU News Article >>](https://news.fiu.edu/2024/art-inspired-by-science-student-researchers-are-using-their-creative-talents-to-share-their-love-of-nature)
+:::

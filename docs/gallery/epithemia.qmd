@@ -1,0 +1,13 @@
+---
+title: epithemia
+author: Paige M Kleindl
+image: ../images/epithemia.jpg
+description: Acrylic on canvas
+categories: individual
+date: 2025-11-01 08:10:41
+format:
+  html:
+    page-layout: full
+---
+
+![](../images/epithemia.jpg)

@@ -1,21 +1,94 @@
 ---
-title: "Home"
+title: "Paige M Kleindl"
+subtitle: Aquatic Ecologist
 about:
-  template: jolla
-  image: Paige Kleindl August August 2024 -01362.jpg
+  id: header
+  template: trestles
+  image: images/headshot.jpg
+  image-width: 10cm
+  image-shape: round
   links:
-    - icon: twitter
-      text: twitter
-      href: https://twitter.com
-    - icon: github
-      text: Github
+    - text: "{{< iconify simple-icons:orcid >}}"
+      href: https://orcid.org/0000-0002-0728-3985
+    - text: "{{< iconify simple-icons:googlescholar >}}"
+      href: https://scholar.google.com/citations?hl=en&user=bi0W_yUAAAAJ
+    - text: "{{< iconify simple-icons:linkedin >}}"
+      href: https://www.linkedin.com/in/paige-kleindl-646854299/  
+    - text: "{{< iconify simple-icons:github >}}"
       href: https://github.com/pmkleindl
+    - text: "{{< iconify fa:envelope >}}"
+      href: "mailto:pklei007@fiu.edu" 
 ---
 
-Hi it is me, Paige the ecosystem ecologist!
+::: {#header}
+My name is Paige Kleindl (*she/her*) and I am a Biology Ph.D. candidate a part of Dr. Evelyn Gaiser's [Aquatic Ecology Laboratory](https://algae.fiu.edu/) at Florida International University. I am a freshwater ecologist enthusiastic about primary producers, community ecology, and biological interactions. My research illuminates macrophyte and benthic microbial responses to shifting environmental conditions, which informs the conservation, restoration, and management of shallow water bodies at large. The questions I ask are fueled by curiosity and ecological theory, and my head and heart are devoted to creative inquiry and science communication. Please explore to learn more about my many facets!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+<br>
 
-```{r}
-1 + 1
-```
+{{< iconify ph:plant-duotone >}} Ecology {{< iconify si:wrench-duotone >}} Coding {{< iconify icon-park-twotone:people >}} Community Building  {{< iconify gis:hiker >}} Hiking {{< iconify mdi:paint-outline >}} Painting {{< iconify lucide:drum >}} Drumming
+
+<br>
+
+{{< iconify simple-line-icons:graduation >}} Ph.D. in Biology ∙ Florida International University ∙ 2026<br>
+{{< iconify simple-line-icons:graduation >}} M.S. in Biology ∙ Grand Valley State University ∙ 2019<br>
+{{< iconify simple-line-icons:graduation >}} B.S. in Biology ∙ Ohio Northern University ∙ 2017
+:::
+
+<br>
+<br>
+<br>
+<br>
+
+::: {.content-block}
+::: {.feature}
+
+
+::: {.feature}
+### Scientific Researcher
+
+<img src="images/fieldheadshot.jpg" width="300" height="300" shape="round" style="float:left; margin-right: 20px;"/> 
+
+Spanning rivers, lakes, and wetlands from temperate to subtropical regions, I address how producer community production, structure, and function is shaped by the surrounding landscape's environmental and spatial heterogeneity and by associations and interactions with other organisms.
+
+::: {.learn-more}
+[Learn More >>](https://pmkleindl.github.io/research.html)
+:::
+:::
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+::: {.feature}
+### Creative Communicator
+
+<img src="images/presentersquare.jpg" width="300" height="300" shape="round" style="float:left; margin-right: 20px;"/>
+
+There are different ways of knowing and showing complex places, patterns, and processes; I facilitate and participate in spaces for sharing products formed at the intersections of the arts, sciences, and humanities.  
+
+::: {.learn-more}
+[Learn More >>](https://pmkleindl.github.io/intersection.html)
+:::
+:::
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+::: {.feature}
+### Ecological Artist
+
+<img src="images/mass.jpg" width="300" height="300" shape="round" style="float:left; margin-right: 20px;"/>
+
+Emotion, deeper feeling and belonging are a part of our experiences in the natural world, and creating allows me to creatively express my ecological intrigue and to explore my role as an environmental steward.
+
+::: {.learn-more}
+[Learn More >>](https://pmkleindl.github.io/gallery.html)
+:::
+:::
