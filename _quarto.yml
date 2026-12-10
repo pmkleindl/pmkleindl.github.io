@@ -15,8 +15,8 @@ website:
         href: about.qmd
       - text: "Research"
         href: research.qmd
-      - text: "Intersection"
-        href: intersection.qmd
+      - text: "Communication"
+        href: communication.qmd
       - text: "Gallery"
         href: gallery.qmd
       - text: "CV"
